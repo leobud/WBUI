@@ -59,7 +59,7 @@
         ]
       },
       {
-        "layout": 3,
+        "layout": 2,
         "buttontext": "<TextStyle.Green>Info</>",
         "imageurl": "https://cdn.discordapp.com/attachments/818115628186468353/1170103753555324949/Stoney.png?ex=6557d30a&is=65455e0a&hm=ceb566720be3451c8ea245926105fba37067f0d2da3bd5c010e37f8b0129f490&",
         "content": [
@@ -68,12 +68,8 @@
             "text": "Do Not Build with Vanilla Structures (They May Not Lock)\nInstead Build with either Cyberstructures or Arkitect Structure Remastered\nThat includes benches and etc..\n\nPut all dinos in dino depot terminal, they will produce eggs faster and other resources.\nDung Beetles will make Fertilizer and Oil and send to crop Plots\nSnails will Produce Cement Paste\nBasio will make oil\nYou can also use the Dino Depot Terminal to transfer between Maps\n(Go in its settings and change to terminal)\n\nUse Potions for Raising babies, bypassing mating and changing sex\n\nYou can add your Display filters by going into AAT>User Preferences>Automation\nMost Common are:\ngrass.sizescale 0\nr.Fog 0\nr.VolumetricCloud 0\n\nBuild a Nice base\nAny structure with less than 20 items have a decay time of 2 days (VIP 4 days)\nBases will have decay time of 8 days (VIP 14 days)\nBy logging in, you can reset your time for all servers, to check a base type /decaytime\nA field will show, showing the area coverage\n\n\n \n \n \n"
           },
           {
-            "title": "<TextStyle.Green>Donations</>",
-            "text": "For Consoles \nDiscord link\n <TextStyle.Green>https://discord.gg/HmdzstVMpW</>\n\nDonations-Shop link \n <TextStyle.Green>https://sasstore.tebex.io//</>\nFor PC Press F3 For shop \n \n 50 points are earned every 30 minutes to purchase items from shop. \n \n Earn More points by donating. Use the Purchase Points Button for link \nYou can give donations by purchasing points. \n \n Click the tab Purchase Points , this will take you to the Tebex store. \n \n In the store click ARK SHOP ASCENDED then select the package, be sure to log in with your Steam account. If Purchasing a Pkg/Subscription be sure to enter your discord name at checkout so that a role may be provided. Also be sure to link your discord with the server. \n \n if Purchasing Points use /redeem tbx-id in game chat, which you will be given a tbx-id at checkout. \n\n Points are instantly transferred to your player once purchased."
-          },
-          {
-            "title": "Solo Farm ",
-            "text": "Commands:\n/farm [AttackType] (Chat) - Toggle farming on dino you're looking, riding or carrying.\n/stopall (Chat) - Stop all your dinos from farming."
+            "title": "<RichColor Color=\"0,1,0,1\">More Information</>",
+            "text": "<RichColor Color=\"1,0.5,0,1\">Player Commands for buildZone</>\n\n/mytribe\nShows your tribe name and ID.\n\n/tribeloghook <url>\nTribe admins only. Sends your tribe's log from every map to a Discord webhook. Use /tribeloghook off to remove it.\n\n/decay\nLook at a structure or dino to see its tribe's last login and time until decay. Look at nothing for your own tribe.\n\n/buildzone add [name] | list | remove <number> | name <number> <name> | show\nTribe admins manage the tribe's build zones on this map. show draws them for your tribe."
           }
         ]
       }
