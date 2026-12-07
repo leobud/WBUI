@@ -8,8 +8,8 @@
       "disableicontext": false,
       "iconposition": 0,
       "icontextcolor": 0,
-      "openonstart": false,
-      "openonstartonlynewplayers": true,
+      "openonstart": true,
+      "openonstartonlynewplayers": false,
       "updateinterval": 12
     },
     "tabs": [
@@ -19,12 +19,12 @@
         "imageurl": "https://cdn.discordapp.com/attachments/818115628186468353/1170103753555324949/Stoney.png?ex=6557d30a&is=65455e0a&hm=ceb566720be3451c8ea245926105fba37067f0d2da3bd5c010e37f8b0129f490&",
         "content": [
           {
-            "title": "<TextStyle.Red>👋 Welcome to Stone Age Society Servers!</>",
-            "text": "Welcome to Stone Age Society Servers,  \r\n \r\n Please make a tribe \r\n\r\n Daily Restarts start at 5:00 am CST \r\n\r\n This server is a WIP settings and mods are subject to change. \r\n\r\n We use auto decay, if your tribe is offline for more than 8 days your dinos and structures will be auto-wiped. To check decay time on any structure or dino, target them with your crosshair and type /decaytime for the time remaining. \r\n \r\n Structures that have less than 10 items will decay in 2 days (usually for unmanned taming pens)  \r\n\r\n ANY item that is the same as the recipe is disabled. \r\n\r\n Do Not use names like 123 or human, Do Not use profanity or derogatory names, these will be renamed.\r\n \r\n This is a US server. Please only speak English in General Chat."
+            "title": "<TextStyle.Red>👋 Welcome to StoneAge Society Servers!</>",
+            "text": "Welcome to StoneAge Society Servers,  \n\n <RichColor Color=\"1,0,0,1\">WARNING — ONE-WAY TRANSFER</>\nThe Island → Ragnarok | Progression \n\nWhen you transfer to Ragnarok, you’ll start over as a new Level 1 character. All your items will be lost. Once you travel, you cannot transfer back to The Island.\n\nOnly continue if you’re ready to start over on Ragnarok.\n \n Please make a tribe. \n<RichColor Color=\"1,0,0,1\">Do not use names like 123 or human, Do not use profanity or derogatory names, you will be removed and your base decayed.</>\n\n Daily restarts start at 5:00 am CST \n\n This server is a WIP settings and mods are subject to change. \n\n We use auto decay, if your tribe is offline for more than 8 days your dinos and structures will be auto-wiped. To check the decay time on any structure or dino, target them with your crosshair and type /decaytime for the time remaining. \n(VIP gets 16 days)\n \n Structures that have less than 20 items will decay in 2 days (usually for unmanned taming pens)\n(VIP gets 4 Days for Rapid Decay)\n\nBy typing /decaytime in chat when looking at your structures, you will see the area in which a base will decay.\nThis will also tell you the time in which the base will decay.\n \n This is a US server. Please only speak English in General Chat."
           },
           {
             "title": "<TextStyle.Red>Notes</>",
-            "text": "On most mods by holding down the menu you can select the guides for more information visit our discord\r\n\r\nStructure take damage so build with that in mind, Dont build thatch houses"
+            "text": "On most mods by holding down the menu you can select the guides for more information visit our discord\r\n\r\nStructure take damage so build with that in mind, Don't build thatch houses"
           }
         ]
       },
@@ -35,30 +35,26 @@
         "content": [
           {
             "title": "<TextStyle.Blue>Rules</>",
-            "text": "By playing on this server you consent to the rules laid out below: \n \n -Do not use Profanity in general chat. a filter is in place. \n \n -Any items or exploits found that bypass the mod progression will be removed immediately and multiple infractions will result in a ban. \n \n -Do Not use names that are derogatory, offensive, or contain vulgarity.  Your character will be renamed. \n \n -No excessive placement of structures, pillars, foundations, etc. (i.e. structure spamming) \n \n -No Building or blocking of caves or concentrated resource locations that include artifacts or loot crates or have more than 6 nodes of resources. \n \n -No blocking of obelisks. \n \n -No hacking or abusing any game bugs or game exploits. \n \n -No dropping or leading/kiting dinos into someones base for the purpose of killing their dinos or destroying their base. This will lead to an immediate ban. \n \n -No blocking resource spawns with random structures or small bases. \n \n -No placing structures near an enemy base to cause harassment. \n \n -No Placing any structure for future building or holding any spot even if its temporary. Random buildings found will have ALL tribe structures wiped. So if you have a new person in your tribe, make sure they did NOT build random buildings on the beach or any location."
+            "text": "By playing on this server you consent to the rules laid out below: \n \n -Do not use Profanity in general chat. a filter is in place. \n \n -Any items or exploits found that bypass the mod progression will be removed immediately and multiple infractions will result in a ban. \n \n -Do not use names that are derogatory, offensive, or contain vulgarity.  Your character will be renamed. \n \n -No excessive placement of structures, pillars, foundations, etc. (i.e. structure spamming) \n \n -No Building or blocking of caves or concentrated resource locations that include artifacts or loot crates or have more than 6 nodes of resources. \n \n -No blocking of obelisks. \n \n -No hacking or abusing any game bugs or game exploits. \n \n -No dropping or leading/kiting dinos into someone's base for the purpose of killing their dinos or destroying their base. This will lead to an immediate ban. \n \n -No blocking resource spawns with random structures or small bases. \n \n -No placing structures near an enemy base to cause harassment. \n \n -No Placing any structure for future building or holding any spot even if its temporary. Random buildings found will have ALL tribe structures wiped. So if you have a new person in your tribe, make sure they did NOT build random buildings on the beach or any location."
           },
           {
             "title": "<TextStyle.Blue>Rules Cont</>",
-            "text": "-Do Not leave taming pens unattended, this would be the same as a second structure and ALL tribe structures will be wiped \n \n -One 50x50 base per tribe. Do not exceed 20 walls high. \n \n -Do NOT leave your dinos out use soulballs. Dinos left out in the world will be destroyed. No more than 10 dinos should be out at a time (Except for gachas and other dinos that only produce outside of terminal, or while actively breeding. \n \n -No racism or verbal bullying in-game,  zero tolerance is in effect for this rule.\n \n -Do not give away or trade tames/saddles to players that have not already tamed/crafted them.  Do not give away or trade items, resources, or Fertilized Eggs to players that are lower level or havent progressed to that stage of the mod/game. \n \n -Abusing any mechanic or broken ark mechanic may result in you being banned. \n \n -All Teleporters in the wild MUST be set to public. Failure to do this will result in limiting only 1 per tribe. Max amount of teleporters per tribe is 5 \n \n -The Max amounbt of Beds in the wild is limited to 10 more than that will be instanly destroyed. Use Sleeping bags /n /n -Do Not hang around players doing bosses or Dinos that give aoe loot just to get free loot or get items that are higher than your progression.  This includes jumping into a fight when you were not asked to. \n \n -Do not help new players to get egg by killing off wyverns in the wyvven trench or dinos that produce eggs on death. they must get them on thier own. \n \n -No Breeding of dinos with no gender, these would be mod dinos and are too OP for the mod and not balanced "
+            "text": "-Do not leave taming pens unattended, this would be the same as a second structure and ALL tribe structures will be wiped \n \n -One 50x50 base per tribe per Map. Do not exceed 20 walls high. \n \n -Do NOT leave your dinos out use soulballs. Dinos left out in the world will be destroyed. No more than 10 dinos should be out at a time (Except for gachas and other dinos that only produce outside of terminal, or while actively breeding. \n \n -No racism or verbal bullying in-game,  zero tolerance is in effect for this rule.\n \n -Do not give away or trade tames/saddles to players that have not already tamed/crafted them.  Do not give away or trade items, resources, or Fertilized Eggs to players that are lower level or haven't progressed to that stage of the mod/game. \n \n -Abusing any mechanic or broken ark mechanic may result in you being banned. \n \n -All Teleporters in the wild MUST be set to public. Failure to do this will result in limiting only 1 per tribe. Max amount of teleporters per tribe is 5 \n \n -The Max amount of Beds in the wild is limited to 10 more than that will be instantly destroyed. Use sleeping bags.\n\n-Do not hang around players doing bosses or Dinos that give aoe loot just to get free loot or get items that are higher than your progression.  This includes jumping into a fight when you were not asked to. \n \n -Do not help new players to get egg by killing off wyverns in the wyvern trench or dinos that produce eggs on death. they must get them on their own. \n \n -No Breeding of dinos with no gender, these would be mod dinos and are too OP for the mod and not balanced "
           },
           {
             "title": "<TextStyle.Blue>Rules Cont</>",
-            "text": "Boss & Event Rules\n\nNo bossing in the open world. Bossing is restricted to our public arenas. (Access via Teleporter)\nNo drop-stealing from boss fights.\nNo kiting bosses to uninvolved players, or any other form of boss-related griefing. If you summon a boss you can’t handle, ask for help in general chat or ask if an admin is available to wipe it. \nKeep our arenas clean. No clutter! Do not leave boss structures in the arena after use. Pick them up and take them with you when you leave."
+            "text": "Boss & Event Rules\n\nFor Bosses that are summoned\nNo bossing in the open world. Bossing is restricted to our public arenas. (Access via Teleporter)\nNo drop-stealing from boss fights.\nNo kiting bosses to uninvolved players, or any other form of boss-related griefing. If you summon a boss you can’t handle, ask for help in general chat or ask if an admin is available to wipe it. \nKeep our arenas clean. No clutter! Do not leave boss structures in the arena after use. Pick them up and take them with you when you leave."
           }
         ]
       },
       {
-        "layout": 2,
+        "layout": 1,
         "buttontext": "<TextStyle.Yellow>Settings</>",
         "imageurl": "https://cdn.discordapp.com/attachments/818115628186468353/1170103753555324949/Stoney.png?ex=6557d30a&is=65455e0a&hm=ceb566720be3451c8ea245926105fba37067f0d2da3bd5c010e37f8b0129f490&",
         "content": [
           {
             "title": "<TextStyle.Yellow>Setting</>",
-            "text": "<TextStyle.Red>Settings are Subject to Change and are different from server to server </>\n\n Max Dino Levels 300 \n\n Player Levels 130 with chibi 135 \n\n Harvest 10x \n\n Taming 3x \n\n Mating Interval Multiplier: 1x \n\n Egg Hatch Speed Multiplier: 1x \n\n Crop Growth Speed Multiplier: 100\n\n Custom drops "
-          },
-          {
-            "title": "<TextStyle.Yellow>WeekEnd Rates</>",
-            "text": "<TextStyle.Red>Starting on Saturday at 1 Am CST Weekend Rates are effective until Monday at 1 AM CST</>\n\nCropGrowthSpeedMultiplier=50\nHarvestAmountMultiplier=50\nMatingIntervalMultiplier=0.01\nBabyMatureSpeedMultiplier=50\nEggHatchSpeedMultiplier=100\nXPMultiplier=50\nTamingSpeedMultiplier=50\nMatingSpeedMultiplier=50"
+            "text": "<TextStyle.Red>Settings are Subject to Change and are different from server to server </>\n\n Max Dino Levels 150\n\n Player Levels 105 with chibi 110 \n\n Player Xp 3x\n\n Harvest 5x \n\n Taming 5x \n\n Mating Interval Multiplier: .2x\n\n Egg Hatch Speed Multiplier: 10x \n\n Crop Growth Speed Multiplier: 100\n\n Custom drops \n\nORP (Offline Raid Protection) is on, Base wont be destroyed if your offline by dinos"
           }
         ]
       },
@@ -69,11 +65,11 @@
         "content": [
           {
             "title": "<TextStyle.Green>Information</>",
-            "text": "For Consoles \r\nDiscord link\r\n <TextStyle.Green>https://discord.gg/HmdzstVMpW</>\r\n\r\nDonations-Shop link \r\n <TextStyle.Green>https://asgamesstore.tebex.io/</>\r\nFor PC Press F3 For shop \r\n \r\n 50 points are earned every 30 minutes to purchase items from shop. \r\n \r\n Earn More points by donating. Use the Purchase Points Button for link \r\n \r\n \r\n \r\n If your having problems with fps frames try these settings.\r\n open command by hitting the ` key above tab on pc \r\n \r\n r.VolumetricCloud 0 \r\n r.Fog 0 \r\n grass.enable 0 \r\n r.Streaming.PoolSize 0 \r\n r.Streaming.PoolSize 0 \r\n r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 \r\n r.DynamicGlobalIlluminationMethod 2 \r\n r.ShadowQuality 0"
+            "text": "Do Not Build with Vanilla Structures (They May Not Lock)\nInstead Build with either Cyberstructures or Arkitect Structure Remastered\nThat includes benches and etc..\n\nPut all dinos in dino depot terminal, they will produce eggs faster and other resources.\nDung Beetles will make Fertilizer and Oil and send to crop Plots\nSnails will Produce Cement Paste\nBasio will make oil\nYou can also use the Dino Depot Terminal to transfer between Maps\n(Go in its settings and change to terminal)\n\nUse Potions for Raising babies, bypassing mating and changing sex\n\nYou can add your Display filters by going into AAT>User Preferences>Automation\nMost Common are:\ngrass.sizescale 0\nr.Fog 0\nr.VolumetricCloud 0\n\nBuild a Nice base\nAny structure with less than 20 items have a decay time of 2 days (VIP 4 days)\nBases will have decay time of 8 days (VIP 14 days)\nBy logging in, you can reset your time for all servers, to check a base type /decaytime\nA field will show, showing the area coverage\n\n\n \n \n \n"
           },
           {
-            "title": "<TextStyle.Green>Donations</>",
-            "text": "You can give donations by purchasing points. \n \n Click the tab Purchase Points , this will take you to the Tebex store. \n \n In the store click ARK SHOP ASCENDED then select the pkg, be sure to log in with your Steam account. If Purchasing a Pkg/Subscription be sure to enter your discord name at checkout so that a role maybe provided. Also be sure to link your discord with the server. \n \n if Purchasing Points use /redeem tbx-id in game chat, which you will be given a tbx-id at checkout. \n\n Points are instantly transfered to your player once purchased."
+            "title": "<RichColor Color=\"0,1,0,1\">More Information</>",
+            "text": "<RichColor Color=\"1,0.5,0,1\">Player Commands for buildZone</>\n\n/mytribe\nShows your tribe name and ID.\n\n/tribeloghook <url>\nTribe admins only. Sends your tribe's log from every map to a Discord webhook. Use /tribeloghook off to remove it.\n\n/decay\nLook at a structure or dino to see its tribe's last login and time until decay. Look at nothing for your own tribe.\n\n/buildzone add [name] | list | remove <number> | name <number> <name> | show\nTribe admins manage the tribe's build zones on this map. show draws them for your tribe."
           }
         ]
       }
@@ -85,7 +81,7 @@
       },
       {
         "text": "Purchase Points",
-        "url": "https://sasstore.tebex.io/"
+        "url": "https://www.patreon.com/8677750/join "
       }
     ],
     "version": 2
